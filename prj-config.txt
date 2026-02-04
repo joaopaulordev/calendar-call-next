@@ -1,0 +1,53 @@
+npm i @ignite-ui/react@latest
+
+npm i phosphor-react
+
+npm i react-hook-form @hookform/resolvers zod
+
+npm i prisma@4.7.1 -D
+npm i @prisma/client@4.7.1
+npx prisma init --datasource-provider SQLite
+npx prisma migrate dev
+npx prisma studio
+npx prisma generate
+
+
+npm i axios
+
+npm i nookies
+
+npm install next-auth
+
+Valide se já gerou as tipagens basta rodar no terminal:
+npx prisma generate
+import { User, Account } from '@prisma/client'
+
+npm i dayjs
+
+npm i @tanstack/react-query@4.20.4
+"@tanstack/react-query": "^4.20.4",
+
+npm i googleapis
+npm i next-seo@5.15.0
+
+docker run --name mysqlcall -e MYSQL_ROOT_PASSWORD=dockercall -p 3306:3306 mysql:latest
+docker start mysqlcall
+docker stop mysqlcall
+
+---------------------Configurando Git-------------------------------------------
+git init
+git log
+git status
+git add .
+git commit -m "Implemented" --no-verify
+
+git branch -M main
+git remote add origin https://github.com/joaopaulordev/calendar-call-next.git
+git push -u origin main
+git push -f origin main
+git pull origin main
+---------
+git remote
+git remote rm origin
+git fetch origin main
+---------
